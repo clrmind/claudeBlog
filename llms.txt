@@ -9,6 +9,7 @@
   AI 블로그 자동 작성 SaaS '오토포스트PRO'(https://aiblog.zionlabs.org).
 
 ## 최근 글
+- [모니터 앞 루틴의 변화, 고지혈증 낮추는 식단의 모든 것](https://blog.zionlabs.org/posts/post_20261202_080007.html)
 - [금융기관 파산 시 예금자보호법 적용 범위와 원금 및 이자 계산법](https://blog.zionlabs.org/posts/post_20261201_080008.html)
 - [연말정산 환급 많이 받는 법: 통신비와 최신 장비 공략](https://blog.zionlabs.org/posts/post_20261130_080008.html)
 - [상속세 면제 한도와 계산법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261129_080009.html)
@@ -23,4 +24,3 @@
 - [IRP 개인형퇴직연금 세액공제 한도와 연말정산 환급금 계산 방법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261120_080010.html)
 - [법인 사업자 인터넷 전용회선 요금 체계와 SLA 계약 시 필수 확인 사항](https://blog.zionlabs.org/posts/post_20261119_080009.html)
 - [연차수당 계산법과 미사용 수당 지급 기준은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261118_080012.html)
-- [실업급여 조건과 신청 절차는 무엇인가요?](https://blog.zionlabs.org/posts/post_20261117_080048.html)
