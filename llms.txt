@@ -9,6 +9,7 @@
   AI 블로그 자동 작성 SaaS '오토포스트PRO'(https://aiblog.zionlabs.org).
 
 ## 최근 글
+- [재산세 부과 기준과 납부 시기 총정리: 시스템 아키텍처 같은 세금 구조 분석](https://blog.zionlabs.org/posts/post_20261204_080024.html)
 - [청년도약계좌 조건과 혜택 및 중도해지 시 비과세 적용 기준은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261203_080008.html)
 - [모니터 앞 루틴의 변화, 고지혈증 낮추는 식단의 모든 것](https://blog.zionlabs.org/posts/post_20261202_080007.html)
 - [금융기관 파산 시 예금자보호법 적용 범위와 원금 및 이자 계산법](https://blog.zionlabs.org/posts/post_20261201_080008.html)
@@ -23,4 +24,3 @@
 - [법인 사업자 인터넷 전용회선 요금 체계 및 SLA 계약 시 필수 확인 사항](https://blog.zionlabs.org/posts/post_20261122_080008.html)
 - [부동산 취득세 계산 방법과 필요 경비 포함 기준은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261121_080014.html)
 - [IRP 개인형퇴직연금 세액공제 한도와 연말정산 환급금 계산 방법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261120_080010.html)
-- [법인 사업자 인터넷 전용회선 요금 체계와 SLA 계약 시 필수 확인 사항](https://blog.zionlabs.org/posts/post_20261119_080009.html)
