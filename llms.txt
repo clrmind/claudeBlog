@@ -9,6 +9,7 @@
   AI 블로그 자동 작성 SaaS '오토포스트PRO'(https://aiblog.zionlabs.org).
 
 ## 최근 글
+- [실비보험 가입 전 확인사항 및 보장 제외 항목 비교 방법](https://blog.zionlabs.org/posts/post_20261206_080010.html)
 - [증여세 면제 한도 부부 자녀별 공제 금액과 신고 방법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261205_080012.html)
 - [재산세 부과 기준과 납부 시기 총정리: 시스템 아키텍처 같은 세금 구조 분석](https://blog.zionlabs.org/posts/post_20261204_080024.html)
 - [청년도약계좌 조건과 혜택 및 중도해지 시 비과세 적용 기준은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261203_080008.html)
@@ -23,4 +24,3 @@
 - [IDC 상면 임대 계약 가이드: 전력 용량 산정 기준과 SLA 필수 확인 사항](https://blog.zionlabs.org/posts/post_20261124_080715.html)
 - [법인 사업자 인터넷 전용회선 대역폭 산정 기준과 트래픽 병목 해결](https://blog.zionlabs.org/posts/post_20261123_080011.html)
 - [법인 사업자 인터넷 전용회선 요금 체계 및 SLA 계약 시 필수 확인 사항](https://blog.zionlabs.org/posts/post_20261122_080008.html)
-- [부동산 취득세 계산 방법과 필요 경비 포함 기준은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261121_080014.html)
