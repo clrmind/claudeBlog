@@ -9,6 +9,7 @@
   AI 블로그 자동 작성 SaaS '오토포스트PRO'(https://aiblog.zionlabs.org).
 
 ## 최근 글
+- [자동차보험 할인 특약 종류 및 가입 조건은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261208_080011.html)
 - [육아기 근로시간 단축 제도 신청 방법과 급여 지원금 계산 기준](https://blog.zionlabs.org/posts/post_20261207_080017.html)
 - [실비보험 가입 전 확인사항 및 보장 제외 항목 비교 방법](https://blog.zionlabs.org/posts/post_20261206_080010.html)
 - [증여세 면제 한도 부부 자녀별 공제 금액과 신고 방법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261205_080012.html)
@@ -23,4 +24,3 @@
 - [프리랜서 세금 신고 방법과 종합소득세 절세 가이드](https://blog.zionlabs.org/posts/post_20261126_080029.html)
 - [다자녀 가구 혜택 총정리: 디지털 인프라와 생활 지원 혜택](https://blog.zionlabs.org/posts/post_20261125_080010.html)
 - [IDC 상면 임대 계약 가이드: 전력 용량 산정 기준과 SLA 필수 확인 사항](https://blog.zionlabs.org/posts/post_20261124_080715.html)
-- [법인 사업자 인터넷 전용회선 대역폭 산정 기준과 트래픽 병목 해결](https://blog.zionlabs.org/posts/post_20261123_080011.html)
