@@ -9,6 +9,7 @@
   AI 블로그 자동 작성 SaaS '오토포스트PRO'(https://aiblog.zionlabs.org).
 
 ## 최근 글
+- [역류성 식도염 증상과 일상생활 속 식습관 관리법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261211_080009.html)
 - [부가가치세 신고 기한과 일반과세자 간이과세자 계산 방법](https://blog.zionlabs.org/posts/post_20261210_080009.html)
 - [임대차 3법 계약갱신청구권 행사 조건과 거절 사유는 무엇인가요?](https://blog.zionlabs.org/posts/post_20261209_080014.html)
 - [자동차보험 할인 특약 종류 및 가입 조건은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261208_080011.html)
@@ -23,4 +24,3 @@
 - [상속세 면제 한도와 계산법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261129_080009.html)
 - [기초연금 수급 자격과 소득인정액 계산 방법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261128_080009.html)
 - [청년내일채움공제 조건과 만기 시 수령액 계산 방법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261127_080008.html)
-- [프리랜서 세금 신고 방법과 종합소득세 절세 가이드](https://blog.zionlabs.org/posts/post_20261126_080029.html)
