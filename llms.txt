@@ -9,6 +9,7 @@
   AI 블로그 자동 작성 SaaS '오토포스트PRO'(https://aiblog.zionlabs.org).
 
 ## 최근 글
+- [허리디스크 초기 증상과 일상생활 속 예방법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261216_080008.html)
 - [혈압 낮추는 생활 습관과 실천 가이드: 일상에서 시작하는 관리](https://blog.zionlabs.org/posts/post_20261215_080011.html)
 - [퇴직금 중간정산 사유와 신청 요건 및 지급 절차는 무엇인가요?](https://blog.zionlabs.org/posts/post_20261214_080014.html)
 - [신용점수 올리는 방법과 신용등급 제도 폐지 후 평가 기준](https://blog.zionlabs.org/posts/post_20261213_080009.html)
@@ -23,4 +24,3 @@
 - [재산세 부과 기준과 납부 시기 총정리: 시스템 아키텍처 같은 세금 구조 분석](https://blog.zionlabs.org/posts/post_20261204_080024.html)
 - [청년도약계좌 조건과 혜택 및 중도해지 시 비과세 적용 기준은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261203_080008.html)
 - [모니터 앞 루틴의 변화, 고지혈증 낮추는 식단의 모든 것](https://blog.zionlabs.org/posts/post_20261202_080007.html)
-- [금융기관 파산 시 예금자보호법 적용 범위와 원금 및 이자 계산법](https://blog.zionlabs.org/posts/post_20261201_080008.html)
