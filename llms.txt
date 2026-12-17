@@ -9,6 +9,7 @@
   AI 블로그 자동 작성 SaaS '오토포스트PRO'(https://aiblog.zionlabs.org).
 
 ## 최근 글
+- [투워크 일용직 전자결제 시스템 도입과 활용 가이드](https://blog.zionlabs.org/posts/post_20261217_203247.html)
 - [005930 주가 흐름과 향후 전망, 현명한 투자 접근법](https://blog.zionlabs.org/posts/post_20261217_203138.html)
 - [전세사기 예방을 위한 임대차 계약 시 필수 확인사항과 안심체크리스트는 무엇인가요?](https://blog.zionlabs.org/posts/post_20261217_080016.html)
 - [허리디스크 초기 증상과 일상생활 속 예방법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261216_080008.html)
@@ -23,4 +24,3 @@
 - [육아기 근로시간 단축 제도 신청 방법과 급여 지원금 계산 기준](https://blog.zionlabs.org/posts/post_20261207_080017.html)
 - [실비보험 가입 전 확인사항 및 보장 제외 항목 비교 방법](https://blog.zionlabs.org/posts/post_20261206_080010.html)
 - [증여세 면제 한도 부부 자녀별 공제 금액과 신고 방법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261205_080012.html)
-- [재산세 부과 기준과 납부 시기 총정리: 시스템 아키텍처 같은 세금 구조 분석](https://blog.zionlabs.org/posts/post_20261204_080024.html)
