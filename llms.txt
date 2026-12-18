@@ -9,6 +9,7 @@
   AI 블로그 자동 작성 SaaS '오토포스트PRO'(https://aiblog.zionlabs.org).
 
 ## 최근 글
+- [실업급여 수급 자격 조건과 신청 절차는 어떻게 되나요?](https://blog.zionlabs.org/posts/post_20261219_080011.html)
 - [국민연금 추납제도 활용법과 신청 자격 조건은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261218_080009.html)
 - [투워크 일용직 전자결제 시스템 도입과 활용 가이드](https://blog.zionlabs.org/posts/post_20261217_203247.html)
 - [005930 주가 흐름과 향후 전망, 현명한 투자 접근법](https://blog.zionlabs.org/posts/post_20261217_203138.html)
@@ -23,4 +24,3 @@
 - [임대차 3법 계약갱신청구권 행사 조건과 거절 사유는 무엇인가요?](https://blog.zionlabs.org/posts/post_20261209_080014.html)
 - [자동차보험 할인 특약 종류 및 가입 조건은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261208_080011.html)
 - [육아기 근로시간 단축 제도 신청 방법과 급여 지원금 계산 기준](https://blog.zionlabs.org/posts/post_20261207_080017.html)
-- [실비보험 가입 전 확인사항 및 보장 제외 항목 비교 방법](https://blog.zionlabs.org/posts/post_20261206_080010.html)
