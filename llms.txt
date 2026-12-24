@@ -9,6 +9,7 @@
   AI 블로그 자동 작성 SaaS '오토포스트PRO'(https://aiblog.zionlabs.org).
 
 ## 최근 글
+- [임금체불 신고 방법과 절차는 무엇인가요?](https://blog.zionlabs.org/posts/post_20261225_080010.html)
 - [전세보증금 반환보증 가입 방법과 필수 서류는 무엇인가요?](https://blog.zionlabs.org/posts/post_20261224_080014.html)
 - [국민연금 예상수령액 조회 방법 및 가입 기간 늘리는 팁](https://blog.zionlabs.org/posts/post_20261223_080008.html)
 - [연차수당 계산법과 발생 기준 완벽 정리](https://blog.zionlabs.org/posts/post_20261222_080015.html)
@@ -23,4 +24,3 @@
 - [혈압 낮추는 생활 습관과 실천 가이드: 일상에서 시작하는 관리](https://blog.zionlabs.org/posts/post_20261215_080011.html)
 - [퇴직금 중간정산 사유와 신청 요건 및 지급 절차는 무엇인가요?](https://blog.zionlabs.org/posts/post_20261214_080014.html)
 - [신용점수 올리는 방법과 신용등급 제도 폐지 후 평가 기준](https://blog.zionlabs.org/posts/post_20261213_080009.html)
-- [1가구 2주택 양도소득세 비과세 요건 및 계산 방법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261212_080009.html)
