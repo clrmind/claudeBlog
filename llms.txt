@@ -9,6 +9,7 @@
   AI 블로그 자동 작성 SaaS '오토포스트PRO'(https://aiblog.zionlabs.org).
 
 ## 최근 글
+- [갑상선 기능저하증 증상 및 초기 대처 방법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261229_080009.html)
 - [상속세 면제 한도와 계산법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261228_080010.html)
 - [프리랜서 종합소득세 신고 방법과 필요경비 인정 범위는 무엇인가요?](https://blog.zionlabs.org/posts/post_20261227_080015.html)
 - [종합소득세 신고 방법과 기한 및 필요경비 인정 범위 총정리](https://blog.zionlabs.org/posts/post_20261226_080008.html)
@@ -23,4 +24,3 @@
 - [투워크 일용직 전자결제 시스템 도입과 활용 가이드](https://blog.zionlabs.org/posts/post_20261217_203247.html)
 - [005930 주가 흐름과 향후 전망, 현명한 투자 접근법](https://blog.zionlabs.org/posts/post_20261217_203138.html)
 - [전세사기 예방을 위한 임대차 계약 시 필수 확인사항과 안심체크리스트는 무엇인가요?](https://blog.zionlabs.org/posts/post_20261217_080016.html)
-- [허리디스크 초기 증상과 일상생활 속 예방법은 무엇인가요?](https://blog.zionlabs.org/posts/post_20261216_080008.html)
